@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.custom-time" path="/org/gnome/shell/extensions/custom-time/">
+    <key name="timezone" type="s">
+      <default>'UTC'</default>
+      <summary>Timezone to display</summary>
+      <description>The timezone identifier (e.g. UTC, Europe/London, America/New_York) to use for the secondary clock.</description>
+    </key>
+    <key name="label-prefix" type="s">
+      <default>''</default>
+      <summary>Label prefix</summary>
+      <description>Text prefix before the time string. Leave empty to use the timezone label automatically.</description>
+    </key>
+    <key name="show-label" type="b">
+      <default>true</default>
+      <summary>Show label</summary>
+      <description>Show the timezone label or custom prefix next to the time.</description>
+    </key>
+    <key name="time-format" type="s">
+      <default>'24h'</default>
+      <summary>Time format</summary>
+      <description>Choose between 24-hour, 12-hour, human-readable, or relative-to-local time display.</description>
+    </key>
+    <key name="show-seconds" type="b">
+      <default>false</default>
+      <summary>Show seconds</summary>
+      <description>Display seconds in time-based formats.</description>
+    </key>
+    <key name="use-internet-time" type="b">
+      <default>false</default>
+      <summary>Use NIST time</summary>
+      <description>Fetch time from NIST instead of using the system clock.</description>
+    </key>
+    <key name="clocks-json" type="s">
+      <default>'[]'</default>
+      <summary>JSON representation of all clock instances</summary>
+      <description>Serialized JSON string containing configuration for all clock instances.</description>
+    </key>
+    <key name="selected-clock-id" type="s">
+      <default>''</default>
+      <summary>Selected clock ID</summary>
+      <description>The ID of the clock instance currently selected/focused in settings.</description>
+    </key>
+  </schema>
+</schemalist>

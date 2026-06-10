@@ -1,0 +1,8 @@
+{
+  "uuid": "custom-time@example.com",
+  "name": "Custom Time",
+  "description": "A GNOME Shell extension that displays a custom secondary time next to the system clock.",
+  "shell-version": [ "45", "46", "47", "48" , "50"],
+  "url": "https://github.com/example/custom_time",
+  "settings-schema": "org.gnome.shell.extensions.custom-time"
+}
